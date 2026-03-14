@@ -1,0 +1,13 @@
+{
+  "name": "astro-skills",
+  "version": "0.1.0",
+  "description": "Agent skills for building AI applications with anchor — the context engineering toolkit",
+  "author": {
+    "name": "Astro Intelligence",
+    "url": "https://github.com/astrointelligence-dev"
+  },
+  "repository": "https://github.com/artcgranja/astro-skills",
+  "license": "MIT",
+  "keywords": ["anchor", "context-engineering", "rag", "agents", "memory", "llm"],
+  "skills": "./config/skills/"
+}
