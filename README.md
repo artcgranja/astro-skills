@@ -24,7 +24,7 @@ Skills are structured knowledge files that teach AI coding agents (like Claude C
 ## Installation
 
 ```bash
-git clone https://github.com/artcgranja/astro-skills.git
+git clone https://github.com/Astrointelligence-dev/astro-skills.git
 cd astro-skills
 ./install.sh
 ```
